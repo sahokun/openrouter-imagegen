@@ -22,8 +22,9 @@ POSIX sh。依存は `curl`・`jq`・`base64`。本体はルートの `imagegen.
 ### ブランチと PR
 
 <!-- branch-model:begin -->
-- 既定のブランチは `main`。作業はブランチを切り、`main` への PR にする。
-- PR は squash merge で取り込む。main の履歴には PR のタイトルだけが 1 コミットとして残る。
+- 既定のブランチは `main`。`main` へ直接コミットして push してよい。1 人で保守する小さなスクリプトで、PR を挟む利点が小さいため（PR 必須は採らない）。強制 push とブランチの削除は Ruleset で禁止している。
+- 直接 push するコミットのメッセージも Conventional Commits で書く。
+- PR を使う場合は squash merge で取り込む。main の履歴には PR のタイトルだけが 1 コミットとして残る。
 <!-- branch-model:end -->
 - PR のタイトルは Conventional Commits（`feat: ...`・`fix: ...` など）で、変更の内容が 1 行で分かるように書く。
 - PR がマージされたら、作業ブランチは自動で削除される。
